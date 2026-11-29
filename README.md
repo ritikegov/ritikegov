@@ -23,14 +23,6 @@ Software Engineer at **eGov Foundation**, passionate about building scalable bac
 
 **DevOps & Tools:** Docker, Kubernetes, Git, GitHub, Jira
 
-### 🚀 Projects
-
-- **Restaurant Table Booking App** – Flutter, Dart, SQLite
-- **Birth Registration System** – Java, Spring Boot, PostgreSQL, Kafka
-
-### 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ritikegov&show_icons=true&theme=github_dark)
 
 ### 🤝 Connect With Me
 
